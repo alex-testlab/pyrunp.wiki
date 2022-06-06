@@ -9,6 +9,7 @@ For example:
  But if we want to start a ftp server in another python application, we can use this lib to do it easily.
 
 `p = subprocess.Popen(["runp", 'ftpserver.py', 'run_server:23'])
+
  p.wait()`
  
  
