@@ -8,7 +8,7 @@ For example:
 
 1. Run function in cli without parse options.
 
-runp ftpserver.py run_server:23
+`runp ftpserver.py run_server:23`
 
 2. When we should run python application or function and tranfer some parametrs in another python application.
 
